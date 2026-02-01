@@ -1,0 +1,32 @@
+.applications-page h1 {
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.status.approved {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.status.pending {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.status.rejected {
+  color: #ef4444;
+  font-weight: 600;
+}

@@ -1,0 +1,33 @@
+.dashboard {
+  padding: 24px;
+}
+
+.dashboard h2 {
+  margin-bottom: 20px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.analytics-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+@media (max-width: 900px) {
+  .analytics-section {
+    grid-template-columns: 1fr;
+  }
+}
+.dashboard h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.dashboard {
+  padding-bottom: 40px;
+}

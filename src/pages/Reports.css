@@ -1,0 +1,106 @@
+.reports-page h1 {
+  margin-bottom: 20px;
+}
+
+.report-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.report-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.report-card h3 {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.report-card p {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.report-table {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.report-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table th,
+.report-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: white;
+}
+
+.status.completed {
+  background: #22c55e;
+}
+
+.status.in\ progress {
+  background: #3b82f6;
+}
+
+.status.pending {
+  background: #f59e0b;
+}
+
+.btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #4f46e5;
+  border: 1px solid #4f46e5;
+}
+.add-report {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-report input,
+.add-report select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.add-report button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.btn.danger {
+  background: #ef4444;
+  color: white;
+}
